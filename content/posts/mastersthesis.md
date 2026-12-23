@@ -4,6 +4,12 @@ date = 2022-11-20
 description = "Master's thesis"
 [taxonomies]
 categories = ["Academia"]
+[extra.citation]
+title = "Threshold Pion Photoproduction off Nucleons using the Nuclear Model with Explicit Pions"
+author = "Mikkelsen, Martin"
+publication_date = "2022/11"
+dissertation_institution = "Aarhus University"
+pdf = "MartinMikkelsen.pdf"
 +++
 
 ### Introduction
@@ -33,4 +39,4 @@ The thesis provides insights into the dynamics of pion photoproduction using a n
 
 ### Link
 
-[Master's thesis](https://users-phys.au.dk/~fedorov/subatom/master/MartinMikkelsen.pdf)
+[Master's thesis](/posts/mastersthesis/MartinMikkelsen.pdf)
